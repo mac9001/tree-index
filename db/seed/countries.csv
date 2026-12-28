@@ -1,0 +1,33 @@
+id,name,iso2,region_id
+us,United States,US,north-america
+ca,Canada,CA,north-america
+mx,Mexico,MX,north-america
+pr,Puerto Rico,PR,north-america
+cl,Chile,CL,south-america
+br,Brazil,BR,south-america
+gb,United Kingdom,GB,europe
+fr,France,FR,europe
+dk,Denmark,DK,europe
+bg,Bulgaria,BG,europe
+pl,Poland,PL,europe
+se,Sweden,SE,europe
+gr,Greece,GR,europe
+it,Italy,IT,europe
+es,Spain,ES,europe
+za,South Africa,ZA,africa
+na,Namibia,NA,africa
+mg,Madagascar,MG,africa
+zw,Zimbabwe,ZW,africa
+tz,Tanzania,TZ,africa
+ir,Iran,IR,middle-east
+lb,Lebanon,LB,middle-east
+ps,Palestine,PS,middle-east
+ye,Yemen,YE,middle-east
+my,Malaysia,MY,asia
+jp,Japan,JP,asia
+tw,Taiwan,TW,asia
+cn,China,CN,asia
+in,India,IN,asia
+lk,Sri Lanka,LK,asia
+au,Australia,AU,oceania
+nz,New Zealand,NZ,oceania
