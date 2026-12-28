@@ -1,0 +1,5 @@
+id,name,sort_order,description
+living-protected,Living Protected,1,"Actively living specimen situated inside a national park, state reserve, sacred sanctuary, UNESCO site, or dedicated municipal protection zone."
+living-vulnerable,Living Vulnerable,2,"Living tree facing heightened risk from wildfire, climate drought, soil compaction, structural partial collapse, deforestation, or unregulated visitor traffic."
+fallen-dead,Fallen / Dead,3,"Historically documented record-holder that has died, split, burned, or been felled, preserved in scientific records, dendrochronology, or memorial remnants."
+historic-clonal,Historic Clonal,4,"Living clonal organism whose current above-ground stems continuously replace predecessors anchored to an ancient prehistoric root network."
